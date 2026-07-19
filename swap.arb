@@ -1,0 +1,5 @@
+# swap — Active swap devices and their usage, self-sourced from `swapon --show`.
+! swapon --show every 10s
+list .swap
+source .swap { in }
+grid .swap -row 0 -col 0
